@@ -4,7 +4,7 @@
 
 <h2 align="center">👨‍💻 Tiago — Tripeiro1011</h2>
 <p align="center">
-  🎓 Engenharia Informática @ IPVC · 2º ano &nbsp;|&nbsp; 📍 Viana do Castelo, Portugal
+  🎓 Engenharia Informática @ IPVC · 3º ano &nbsp;|&nbsp; 📍 Famalicão / Viana do Castelo, Portugal
 </p>
 
 <p align="center">
