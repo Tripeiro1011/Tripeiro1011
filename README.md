@@ -36,16 +36,6 @@
 
 <hr>
 
-## 📌 Projetos em Destaque
-
-| Projeto | Descrição | Stack |
-|---------|-----------|-------|
-| [🏗 ProjetoII – GPEPQ](https://github.com/Tripeiro1011/ProjetoII) | Gestão de produtos químicos. Arq. 3 camadas, Maven, PostgreSQL, HikariCP | Java |
-| [🤖 Labirinto IA](https://github.com/Tripeiro1011/Labirinto-IA) | Agente BFS com heurística greedy, lookahead e LRU cache | Python |
-| [🏥 EngSof II – ASP.NET](https://github.com/goncalojbsousa/2026-ei-engsof-a4) | Consultas médicas. ASP.NET Core MVC, EF Core, Docker, PostgreSQL | C# |
-| [🔒 EuGaranto – IHM](https://github.com/Tripeiro1011/v0-eu-garante-storyboards) | App de garantias. Protótipo Figma com heurísticas de Nielsen | UX/Figma |
-
-<hr>
 
 ## 👤 Sobre mim
 
